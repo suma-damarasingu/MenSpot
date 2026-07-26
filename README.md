@@ -1,4 +1,4 @@
-# Urban Edge Salon
+# MEN SPOT SALON
 
 Premium salon management and appointment booking platform. It has a Django REST API secured with JWT and a React/Vite client with customer and salon-owner experiences.
 
