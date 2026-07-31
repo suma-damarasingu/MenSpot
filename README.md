@@ -1,30 +1,12 @@
-# MEN SPOT SALON
+# MenSpot Salon Management System
 
-Premium salon management and appointment booking platform. It has a Django REST API secured with JWT and a React/Vite client with customer and salon-owner experiences.
+MenSpot is a premier luxury salon management web application providing seamless grooming appointment scheduling, service discovery, membership benefits, and admin business control operations.
 
-## Quick start
+## Features
+- **Customer Portal**: Service search & filtering, instant appointment booking, booking history tracking, favourite services, member rewards, and profile management.
+- **Admin Control Centre**: Comprehensive service CRUD operations, booking acceptance & status management, customer management, inventory control, automated reports (PDF/Excel/Print export), membership plans, discount management, and AI price prediction.
+- **Real-Time Data Synchronization**: Instant updates across customer and admin workflows.
 
-### Backend
-
-```powershell
-cd backend
-python -m venv .venv
-.\.venv\Scripts\Activate.ps1
-pip install -r requirements.txt
-Copy-Item .env.example .env
-python manage.py makemigrations salon
-python manage.py migrate
-python manage.py runserver
-```
-
-Set `DATABASE_ENGINE=django.db.backends.mysql` and your MySQL variables in `.env` for MySQL. The supplied development default is SQLite so the project starts immediately.
-
-### Frontend
-
-```powershell
-cd frontend
-npm install
-npm run dev
-```
-
-The client expects the API on `http://127.0.0.1:8000/api` (override with `VITE_API_URL`).
+## Development
+- Frontend: React + Vite + Vanilla CSS
+- Run locally: `cd frontend && npm run dev`
